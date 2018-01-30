@@ -7,10 +7,8 @@ The user can create own account, add own list of stuff and manipulate them by:
 * search the needed item.
 
 ##### Structure of website:
-* [Main Page](http://res.cloudinary.com/tania/image/upload/v1517342815/main_dwpl0q.jpg)
-  * SignIn panel
-  * SignUp panel 
-* [List of items page](http://res.cloudinary.com/tania/image/upload/v1517343088/list_of_items_page_d8ioqh.jpg)
+* [Main Page](https://github.com/TaniaPash/items/wiki/Main-page) 
+* [List of items page](https://github.com/TaniaPash/items/wiki/List-of-items-page)
 
 
 
