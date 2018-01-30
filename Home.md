@@ -4,7 +4,7 @@
 
 The user can create own account, add own list of stuff and manipulate them by: 
 * adding, changing or deleting items;
-* search the needed item.
+* search for an item.
 
 ##### Structure of website:
 * [Main Page](https://github.com/TaniaPash/items/wiki/Main-page) 
