@@ -1,4 +1,4 @@
-## Rechi_app
+## ITEMS_app
 
 ### The application can be used for composing the list of stuff for each user.
 
@@ -7,7 +7,10 @@ The user can create own account, add own list of stuff and manipulate them by:
 * search the needed item.
 
 ##### Structure of website:
-* [Main page](https://gitlab.com/Liovareg/rechi_front/wikis/Main-page) 
-* [LogIn page](https://gitlab.com/Liovareg/rechi_front/wikis/login-page) 
-* [SignUp page](https://gitlab.com/Liovareg/rechi_front/wikis/SignUp-page)
-* [List of items page](https://gitlab.com/Liovareg/rechi_front/wikis/list-of-items-page)
+* [Main Page](http://res.cloudinary.com/tania/image/upload/v1517342815/main_dwpl0q.jpg)
+  * SignIn panel
+  * SignUp panel 
+* [List of items page](http://res.cloudinary.com/tania/image/upload/v1517343088/list_of_items_page_d8ioqh.jpg)
+
+
+
